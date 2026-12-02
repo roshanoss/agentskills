@@ -20,11 +20,11 @@
     "ai-tools",
     "context-engineering"
   ],
-  "homepage": "https://github.com/roshaninfordham/agentskills#readme",
-  "bugs": "https://github.com/roshaninfordham/agentskills/issues",
+  "homepage": "https://github.com/roshanoss/agentskills#readme",
+  "bugs": "https://github.com/roshanoss/agentskills/issues",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/roshaninfordham/agentskills.git"
+    "url": "git+https://github.com/roshanoss/agentskills.git"
   },
   "license": "MIT",
   "author": "Roshan Sharma",
