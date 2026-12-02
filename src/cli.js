@@ -4,7 +4,7 @@ import { getSkill } from './skills.js';
 import { installSkill, TARGETS } from './targets.js';
 import { startServer } from './mcp.js';
 
-const REPO = 'https://github.com/roshaninfordham/agentskills';
+const REPO = 'https://github.com/roshanoss/agentskills';
 
 const tty = () => process.stdout.isTTY;
 const bold = (s) => (tty() ? `\x1b[1m${s}\x1b[0m` : s);
