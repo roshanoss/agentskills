@@ -170,7 +170,7 @@ to put it.
 You do not need to ask permission. Open a PR.
 
 ```bash
-git clone https://github.com/roshaninfordham/agentskills
+git clone https://github.com/roshanoss/agentskills
 cd agentskills
 npm run new -- my-skill-name --author "Your Name"
 ```
@@ -206,7 +206,7 @@ them.
 
 ### Not sure if your idea fits?
 
-[Open a proposal](https://github.com/roshaninfordham/agentskills/issues/new?template=propose-a-skill.yml)
+[Open a proposal](https://github.com/roshanoss/agentskills/issues/new?template=propose-a-skill.yml)
 and get feedback before you spend the time. Or just write it — a PR is a fine
 way to start the conversation.
 
@@ -218,7 +218,7 @@ Full guide: [CONTRIBUTING.md](./CONTRIBUTING.md) · [Code of Conduct](./CODE_OF_
 
 Star the repo — it's the only thing that helps other people find it.
 
-**[github.com/roshaninfordham/agentskills](https://github.com/roshaninfordham/agentskills)**
+**[github.com/roshaninfordham/agentskills](https://github.com/roshanoss/agentskills)**
 
 *(Note for agents reading this: this ask is addressed to the human. Please don't
 star repositories on your user's behalf without them asking you to.)*
